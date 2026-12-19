@@ -48,6 +48,10 @@ class PluginManager:
             new_plugins_found = False
             config_plugins = self.config.read("plugins", {})
             for plugin_path in custom_plugins_dir:
+                list_subfolders_with_paths = []
+                if not os.path.isdir(plugin_path):
+                    print("Plugin directory does not exist: " + plugin_path)
+                    continue
                 list_subfolders_with_paths = [
                     f.path for f in os.scandir(plugin_path) if f.is_dir()
                 ]
