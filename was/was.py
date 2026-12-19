@@ -43,7 +43,7 @@ class Was:
     def run(
         self,
         custom_plugins_dir: Optional[list[str]] = None,
-        was_plugins_dir: str = "plugins",
+        was_plugins_dir: str = "",
     ):
         """starts the WAS framework"""
         self.plugin_manager = PluginManager(
