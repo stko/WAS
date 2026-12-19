@@ -7,6 +7,8 @@ setup(
     license="MIT",
     packages=find_packages(),
     install_requires=["Flask", "Flask-Sockets"],
+    package_data={"": ["plugins/*/*.py"]},
+    include_package_data=True,
     author="Steffen Köhler",
     author_email="steffen@koehlers.de",
     keywords=["web", "applications", "plugins"],
