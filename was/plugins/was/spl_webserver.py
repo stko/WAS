@@ -242,7 +242,6 @@ class SplPlugin(SplThread):
 
     def query_handler(self, queue_event, max_result_count) -> Optional[list]:
         """handler for system queries"""
-        pass
 
     # https://www.delftstack.com/de/howto/python/get-ip-address-python/
     def find_own_ip(self) -> str:
